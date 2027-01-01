@@ -409,6 +409,16 @@ A simulacrum of a hospital with evolvable medical agents. LLMs collaborate as in
 
 ---
 
+### [PersonaEvolve](https://github.com/HATS-ICT/PersonaEvolve)
+
+![GitHub stars](https://img.shields.io/github/stars/HATS-ICT/PersonaEvolve?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/HATS-ICT/PersonaEvolve)
+
+Official repository for the EMNLP 2025 paper "Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations." Simulates crowd behavior in an active shooter incident with LLM agents, and iteratively refines their personas so that the group's collective behavior matches expert expectations.
+
+**Author:** [HATS-ICT](https://github.com/HATS-ICT)
+
+---
+
 ## Predictive Tooling
 
 Tools that use multi-agent society simulations specifically for prediction and forecasting.
